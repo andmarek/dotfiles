@@ -1,0 +1,20 @@
+window-colorspace = display-p3
+keybind = global:ctrl+grave_accent=toggle_quick_terminal
+
+# --- Theme and Colors ---
+# Catppuccin with automatic light/dark switching
+theme = light:Catppuccin Latte,dark:Catppuccin Mocha
+
+# --- Window and Appearance ---
+background-opacity = 0.9
+background-blur-radius = 20
+macos-titlebar-style = transparent
+window-padding-x = 10
+window-padding-y = 8
+window-save-state = always
+window-theme = auto
+
+keybind = cmd+shift+left=previous_tab
+keybind = cmd+shift+right=next_tab
+
+keybind = cmd+shift+comma=reload_config

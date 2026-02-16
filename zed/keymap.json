@@ -1,0 +1,27 @@
+[
+  {
+    "context": "vim_mode == normal && !menu",
+    "bindings": {
+      "space f f": "file_finder::Toggle",
+      "space w": "workspace::Save",
+      "space e": "workspace::ToggleLeftDock",
+      "space /": "pane::DeploySearch",
+      "space g g": "git_panel::ToggleFocus",
+      "space g d": "git::Diff",
+      "space p m": "markdown::OpenPreviewToTheSide",
+    },
+  },
+  {
+    "context": "ProjectPanel && not_editing",
+    "bindings": {
+      "space e": "workspace::ToggleLeftDock",
+      "space g g": "git_panel::ToggleFocus",
+    },
+  },
+  {
+    "context": "GitPanel",
+    "bindings": {
+      "space e": "project_panel::ToggleFocus",
+    },
+  },
+]
